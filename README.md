@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I am actively working on building a websites using HTML,CSS and JS.
+
 <!--
 **Smartzio/Smartzio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
